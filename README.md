@@ -41,3 +41,25 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
+## 📸 Application Screenshots
+
+### Welcome
+![Welcome](assets/screenshots/welcome.jpg)
+
+### Login
+![Login](assets/screenshots/login.jpg)
+
+### Dashboard
+![Dashboard](assets/screenshots/dashboard.jpg)
+
+### AI Copilot
+![Copilot](assets/screenshots/copilot.jpg)
+
+### Forecast
+![Forecast](assets/screenshots/forecast.jpg)
+
+### Scenario Analysis
+![Scenario](assets/screenshots/scenario.jpg)
+
+### Profile
+![Profile](assets/screenshots/profile.jpg)
