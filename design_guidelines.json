@@ -1,0 +1,169 @@
+{
+  "app_name": "Aura Wealth Copilot",
+  "personality": "6 Glass / Luxe",
+  "personality_one_liner": "A cinematic, expensive command center for your future wealth, using deep slate, emerald accents, and glassmorphism.",
+  "color": {
+    "surface": "#09090B",
+    "onSurface": "#FAFAFA",
+    "surfaceSecondary": "#18181B",
+    "onSurfaceSecondary": "#A1A1AA",
+    "surfaceTertiary": "#27272A",
+    "onSurfaceTertiary": "#D4D4D8",
+    "surfaceInverse": "#FAFAFA",
+    "onSurfaceInverse": "#09090B",
+    "brand": "#059669",
+    "brandPrimary": "#10B981",
+    "onBrandPrimary": "#022C22",
+    "brandSecondary": "#34D399",
+    "onBrandSecondary": "#022C22",
+    "brandTertiary": "rgba(16, 185, 129, 0.15)",
+    "onBrandTertiary": "#10B981",
+    "success": "#10B981",
+    "onSuccess": "#022C22",
+    "warning": "#F59E0B",
+    "onWarning": "#451A03",
+    "error": "#EF4444",
+    "onError": "#450A0A",
+    "info": "#E4E4E7",
+    "onInfo": "#18181B",
+    "border": "rgba(255, 255, 255, 0.08)",
+    "borderStrong": "rgba(255, 255, 255, 0.15)",
+    "divider": "rgba(255, 255, 255, 0.06)"
+  },
+  "typography": {
+    "displayFontFamily": "Fraunces",
+    "textFontFamily": "Satoshi",
+    "scale": {
+      "sm": 12,
+      "base": 14,
+      "lg": 16,
+      "xl": 20,
+      "2xl": 24
+    }
+  },
+  "spacing": {
+    "rule": "Generous vertical breathing room for cinematic feel; avoid dense card-heavy clusters. Cards never flush to screen edge; always at least md margin.",
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32,
+    "3xl": 48
+  },
+  "radius_tokens": {
+    "sm": 6,
+    "md": 12,
+    "lg": 20,
+    "pill": 999
+  },
+  "shadow_tier": 0,
+  "navigation": "bottom_tabs",
+  "icon_set": "Phosphor",
+  "glassmorphism": {
+    "enabled": true,
+    "do's": [
+      "Use glass for bottom tab bar, sticky headers over scrolling content, and modal scrims.",
+      "Apply glass overlay on featured/hero cards sitting on a branded backdrop.",
+      "Use translucent tinted base underneath glass (≥75% opacity) to guarantee readability in dark mode."
+    ],
+    "dont's": [
+      "Never apply glass to every button, list row, or form input.",
+      "Do not rely solely on blur without a tint base layer for readability."
+    ]
+  },
+  "platform_libraries": {
+    "glass": {
+      "ios": "expo-glass-effect",
+      "android": "expo-blur",
+      "low_end_android_fallback": "solid surfaceSecondary"
+    },
+    "image": "expo-image",
+    "blur": "expo-blur",
+    "bottom_sheet": "@gorhom/bottom-sheet",
+    "animation": "react-native-reanimated",
+    "gesture": "react-native-gesture-handler"
+  },
+  "screens": [
+    {
+      "name": "Onboarding & Auth",
+      "purpose": "Introduce the digital twin concept and authenticate the user securely.",
+      "states": {
+        "loading": "Spinner centered on the screen.",
+        "empty": "N/A",
+        "error": "Error toast with red warning icon."
+      },
+      "layout": "Full-bleed abstract background image with a top-to-bottom gradient scrim. Typography is oversized and elegant. Content anchored to the bottom third: large display text, subtext, and a full-width glass primary CTA button."
+    },
+    {
+      "name": "Dashboard / Home",
+      "purpose": "Provide a high-level cinematic overview of net worth and projected wealth.",
+      "states": {
+        "loading": "Skeleton UI for KPI cards.",
+        "empty": "Empty state illustration of a minimalist desk; text prompting to 'Connect your financial world'.",
+        "error": "Card showing 'Failed to fetch' with a 'Retry' glass button."
+      },
+      "layout": "Top summary zone featuring a large net worth figure in Fraunces serif font. A glass-effect hero card sits over a blurred emerald backdrop, showing 'Projected Wealth 2035'. Below, a vertical single-column list of recent activity and insights using generous padding and hairline dividers."
+    },
+    {
+      "name": "Scenarios Lab",
+      "purpose": "Interactive charting for testing 'What If' future decisions.",
+      "states": {
+        "loading": "Chart area shows a subtle pulsing gradient skeleton.",
+        "empty": "Icon illustration prompting to 'Create your first simulation scenario'.",
+        "error": "Chart replaced by an error message and retry CTA."
+      },
+      "layout": "Chart-first layout: The top half is dominated by a large interactive area chart (baseline vs scenario). Below the chart are simulation controls (sliders for investment amounts, segmented controls for timelines) in solid surfaceTertiary cards. Insight cards at the bottom summarize best/worst case projections."
+    },
+    {
+      "name": "AI Copilot Chat",
+      "purpose": "Natural language financial assistant for queries and scenario generation.",
+      "states": {
+        "loading": "Thinking animation (subtle pulsing dots) in the assistant's message bubble.",
+        "empty": "Centered greeting with prompt chips (e.g., 'If I buy a car...', 'Project my retirement...') to start the chat.",
+        "error": "Message bubble with red text indicating failure to generate response."
+      },
+      "layout": "Chat-first layout. The message list fills the screen with generous line spacing and large typography for readability. The composer is minimal and pinned at the bottom above the keyboard, sitting inside a glass-effect sticky footer. Prompt suggestion chips scroll horizontally just above the composer."
+    },
+    {
+      "name": "Profile",
+      "purpose": "Manage linked accounts, income, and goals.",
+      "states": {
+        "loading": "Spinner.",
+        "empty": "N/A",
+        "error": "Retry alert."
+      },
+      "layout": "A cover banner at the top using the user portrait image with a gradient scrim. Below, single-column rows for income, expenses, assets, and debts. Each row has a brandTertiary tinted icon container on the left."
+    }
+  ],
+  "images": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1709626011485-6fe000ea2dbc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMGRhcmslMjBlbWVyYWxkJTIwbHV4dXJ5fGVufDB8fHx8MTc4MTIxNDExNHww&ixlib=rb-4.1.0&q=85",
+      "alt": "Abstract geometric dark emerald luxury background"
+    },
+    "user_avatar": {
+      "url": "https://images.unsplash.com/photo-1675726205553-4e348f24da2c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGNpbmVtYSUyMGxpZ2h0aW5nJTIwZGFya3xlbnwwfHx8fDE3ODEyMTQxMTR8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Professional cinematic dark lighting portrait"
+    },
+    "empty_state_desk": {
+      "url": "https://images.unsplash.com/photo-1510851896000-498520af2236?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwZW1wdHklMjBkZXNrJTIwZGFyayUyMG1vb2R5fGVufDB8fHx8MTc4MTIxNDExNHww&ixlib=rb-4.1.0&q=85",
+      "alt": "Minimalist empty desk dark moody"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Strictly adhere to the Glass / Luxe DARK personality. No flat blocks of color where glassmorphism makes sense.",
+    "BANNED: Do not use any blue, indigo, violet, or purple hues. The palette is strictly deep slate and emerald.",
+    "Use Fraunces (weight 400 or 500) for all display numbers and headers (Net Worth, projections). Use Satoshi for all body text.",
+    "Implement the gradient-to-dark scrim pattern (top-to-bottom transparent to solid background) over the hero background image for the Dashboard and Onboarding.",
+    "Scenarios Lab needs a prominent chart area (use a dark-themed area chart) followed by tactile simulation sliders.",
+    "Copilot chat must use a glass footer for the input composer and ensure ample whitespace in message bubbles.",
+    "Remember to include haptic feedback on tab changes, scenario slider drags (on release), and sending chat messages.",
+    "Make sure icons are all Phosphor and have a consistent weight."
+  ],
+  "haptics": {
+    "tab_change": "selection",
+    "button_press": "light",
+    "slider_commit": "medium",
+    "send_message": "medium"
+  }
+}
